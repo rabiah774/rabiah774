@@ -77,18 +77,6 @@ Some projects I've worked on:
  </div>
 ---
 
-
-## 📈 GitHub Activity Graph
-
-<div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=rabiah774&theme=tokyo-night&hide_border=true&area=true"
-    alt="Rabiah's GitHub Activity Graph"
-  />
-</div>
-
----
-
 ## 🐍 Contribution 
 
 <div align="center">
@@ -98,13 +86,7 @@ Some projects I've worked on:
 </div>
 
 ---
-## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rabiah774&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
-
----
 ## 💬 Random Dev Quote
 
 <p align="center">
